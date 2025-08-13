@@ -1,0 +1,40 @@
+<section class="eg-header">
+	<h3>{{localize "EG.Button.WeeklyPlanner"}}</h3>
+	<p>{{localize "EG.Planner.Hint"}}</p>
+</section>
+
+<div class="eg-workload">
+	<p>Budget: {{budget.total}}h (Class {{budget.inClass}}h, Homework {{budget.homework}}h)</p>
+	<p>Planned: {{planned}}h {{#if over}}<span role="alert" aria-live="polite">(Over budget)</span>{{/if}}</p>
+</div>
+
+<div class="eg-actions" data-section="actions">
+	{{#each flags.actions as |a|}}
+	<div data-row="action" data-id="{{a.id}}">
+		<input type="text" name="name" value="{{a.name}}" placeholder="Action name" aria-label="Action name"/>
+		<select name="category" aria-label="Action category">
+			<option {{#if (eq a.category "Academic")}}selected{{/if}}>Academic</option>
+			<option {{#if (eq a.category "Extracurricular")}}selected{{/if}}>Extracurricular</option>
+			<option {{#if (eq a.category "Personal")}}selected{{/if}}>Personal</option>
+		</select>
+		<input type="number" name="hours" min="0" step="1" value="{{a.hours}}" aria-label="Hours"/>
+		<button type="button" data-action="remove-action" aria-label="Remove">×</button>
+	</div>
+	{{/each}}
+</div>
+
+<div class="eg-controls">
+	<button type="button" data-action="add-action">Add Action</button>
+	<span>Actions selected: {{flags.actions.length}} / 3 {{#if requireAttend}} {{#unless hasAttend}}<em>(Hint: include “Attend Class”)</em>{{/unless}}{{/if}}</span>
+</div>
+
+<div class="eg-submit">
+	<div class="eg-allnighters">
+		<button type="button" data-action="sub-allnighter" aria-label="Decrease all-nighters">−</button>
+		<span>All‑Nighters this week: {{flags.allNightersThisWeek}}</span>
+		<button type="button" data-action="add-allnighter" aria-label="Increase all-nighters" {{#unless canAddAllNighter}}disabled{{/unless}}>+</button>
+	</div>
+	<button type="button" data-action="submit-planner">Submit</button>
+</div>
+
+

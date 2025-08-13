@@ -1,0 +1,28 @@
+:root {
+	--eg-accent: #c59a3d;
+	--eg-bg: #121212;
+	--eg-panel: #1c1c1c;
+	--eg-text: #e5e5e5;
+}
+
+.eldergate-app {
+	background: var(--eg-panel);
+	color: var(--eg-text);
+}
+
+.eldergate-app .eg-header {
+	font-weight: 600;
+	color: var(--eg-accent);
+}
+
+.eldergate-badge {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	display: inline-block;
+}
+
+.eldergate-app .eg-card { background: #222; padding: 8px; margin: 6px 0; border: 1px solid #333; }
+.eldergate-spell-footer { margin-top: 6px; padding: 4px; border-top: 1px dashed #444; color: #d9c089; }
+
+

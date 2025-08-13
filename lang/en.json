@@ -1,0 +1,14 @@
+{
+  "EG.App.Title": "Eldergate University",
+  "EG.App.Subtitle": "Where mind, matter, body, and spirit are tempered into mastery.",
+  "EG.Planner.Hint": "Three choices define your week. Choose wisely, and beware the lure of the midnight candle.",
+  "EG.Spell.Warning": "Faculty Notice: Your casting falls under {category}. Proceed only within approved contexts.",
+  "EG.DeansConsole.Tooltip.Advance": "The loom of fate turns. Advance the week to weave new threads.",
+  "EG.Button.Dashboard": "Open Academic Dashboard",
+  "EG.Button.WeeklyPlanner": "Open Weekly Planner",
+  "EG.Button.RelationshipMatrix": "Open Relationship Matrix",
+  "EG.Button.DeansConsole": "Open Dean’s Console",
+  "EG.Button.SpellLedger": "Open Spell Legality Ledger"
+}
+
+

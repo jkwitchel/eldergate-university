@@ -1,0 +1,16 @@
+<section class="eg-header">
+	<h3>{{localize "EG.Button.SpellLedger"}}</h3>
+</section>
+
+<p>GM tool to classify spells by name, school, or trait.</p>
+
+<div>
+	<button type="button" data-action="add-rule">Add Rule</button>
+	<ul>
+		{{#each rules as |r idx|}}
+			<li>#{{idx}} — Category: {{r.category}} — Matcher: {{#if r.matcher.name}}name:"{{r.matcher.name}}"{{/if}}{{#if r.matcher.school}} school:"{{r.matcher.school}}"{{/if}}{{#if r.matcher.tag}} tag:"{{r.matcher.tag}}"{{/if}}</li>
+		{{/each}}
+	</ul>
+</div>
+
+

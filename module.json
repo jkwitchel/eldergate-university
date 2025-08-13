@@ -1,0 +1,43 @@
+{
+  "id": "eldergate-university",
+  "title": "Eldergate University",
+  "description": "Academic life, intrigue, and weekly planning at Eldergate University for PF2e on Foundry VTT v13.",
+  "version": "0.1.0",
+  "authors": [
+    { "name": "Eldergate Team" }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13",
+    "systems": [
+      { "id": "pf2e" }
+    ]
+  },
+  "esmodules": [
+    "dist/eldergate.js"
+  ],
+  "styles": [
+    "styles/eldergate.css"
+  ],
+  "languages": [
+    { "lang": "en", "name": "English", "path": "lang/en.json" }
+  ],
+  "packs": [
+    { "label": "Eldergate Actions", "name": "actions", "path": "packs/actions.db", "type": "Item", "private": false },
+    { "label": "Eldergate Classes", "name": "classes", "path": "packs/classes.db", "type": "JournalEntry", "private": false },
+    { "label": "Eldergate Factions & Clubs", "name": "factions", "path": "packs/factions.db", "type": "JournalEntry", "private": false },
+    { "label": "Eldergate Relics (Sin Set)", "name": "relics", "path": "packs/relics.db", "type": "Item", "private": false },
+    { "label": "Eldergate Clue Nodes", "name": "clues", "path": "packs/clues.db", "type": "JournalEntry", "private": false }
+  ],
+  "url": "https://example.com",
+  "socket": true,
+  "dependencies": [
+    { "id": "lib-wrapper", "type": "module", "compatibility": { "minimum": "1.12.0" } },
+    { "id": "socketlib", "type": "module" }
+  ],
+  "manifest": "",
+  "download": "",
+  "bugs": ""
+}
+
+

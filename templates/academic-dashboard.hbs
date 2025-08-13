@@ -1,0 +1,22 @@
+<section class="eg-header">
+	<h2>{{localize "EG.App.Title"}}</h2>
+	<p>{{localize "EG.App.Subtitle"}}</p>
+</section>
+
+<div class="eg-cards">
+	<div class="eg-card">
+		<h4>Weekly Planner</h4>
+		<p>Week {{weekly.weekNumber}} — Actions: {{weekly.actions.length}} / 3 — All‑Nighters: {{weekly.allNightersThisWeek}}</p>
+		<button type="button" data-action="open-planner">{{localize "EG.Button.WeeklyPlanner"}}</button>
+	</div>
+	<div class="eg-card">
+		<h4>Enrolled Classes</h4>
+		<ul>
+			{{#each enrollment.classes as |c|}}
+				<li>{{c.title}} ({{c.credits}} cr)</li>
+			{{/each}}
+		</ul>
+	</div>
+</div>
+
+
